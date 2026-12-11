@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+/* =================================
+   SAINT MARCELLIN CHAMPAGNAT SCHOOL COLOURS
+================================= */
+
+:root {
+  --color-school-blue: #38BDF8;
+  --color-school-dark-blue: #0369A1;
+
+  --color-school-green: #22C55E;
+  --color-school-dark-green: #15803D;
+
+  --color-school-light-blue: #E0F2FE;
+  --color-school-light-green: #DCFCE7;
+
+  --color-school-white: #FFFFFF;
+  --color-school-text: #334155;
+  --color-school-heading: #0F172A;
+  --color-school-background: #F8FAFC;
+}
+
+
+/* =================================
+   GLOBAL RESET
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* =================================
+   HTML AND BODY
+================================= */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--school-white);
+  color: var(--school-text);
+  line-height: 1.6;
+  min-width: 320px;
+}
+
+
+/* =================================
+   GLOBAL ELEMENTS
+================================= */
+
+a {
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+
+/* =================================
+   WEBSITE MAIN CONTAINER
+================================= */
+
+.school-website {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.school-main-content {
+  width: 100%;
+}

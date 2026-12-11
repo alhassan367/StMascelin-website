@@ -1,0 +1,116 @@
+/*  MISSION AND VISION SECTION */
+
+.mission-vision-section {
+  padding: 85px 5%;
+  background-color: var(--school-light-blue);
+}
+
+.mission-vision-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.mission-vision-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 45px;
+}
+
+.mission-vision-subtitle {
+  color: var(--school-secondary-dark);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.mission-vision-title {
+  color: var(--school-primary-dark);
+  font-size: 36px;
+  margin: 12px 0;
+}
+
+.mission-vision-introduction {
+  font-size: 15px;
+  color: var(--school-text);
+}
+
+/* MISSION AND VISION GRID */
+
+.mission-vision-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 30px;
+}
+
+
+/* =================================
+   MISSION CARD
+================================= */
+
+.mission-card,
+.vision-card {
+  padding: 40px 30px;
+
+  background-color: var(--school-white);
+
+  border-radius: 12px;
+
+  text-align: center;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+
+  transition: transform 0.3s ease;
+}
+
+
+.mission-card:hover,
+.vision-card:hover {
+  transform: translateY(-7px);
+}
+
+
+.mission-icon,
+.vision-icon {
+  font-size: 40px;
+
+  margin-bottom: 15px;
+}
+
+
+.mission-card-title,
+.vision-card-title {
+  font-size: 24px;
+
+  color: var(--school-primary-dark);
+
+  margin-bottom: 15px;
+}
+
+
+.mission-card-description,
+.vision-card-description {
+  font-size: 15px;
+
+  line-height: 1.8;
+
+  color: var(--school-text);
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+
+  .mission-vision-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mission-vision-title {
+    font-size: 29px;
+  }
+
+}

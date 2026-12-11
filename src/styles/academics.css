@@ -1,0 +1,127 @@
+/* ACADEMICS PAGE */
+.academics-page {
+  width: 100%;
+  padding: 80px 0;
+  background-color: var(--school-background);
+}
+
+/* ACADEMICS CONTAINER */
+.academics-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ACADEMICS HEADING */
+.academics-heading {
+  max-width: 750px;
+  margin: 0 auto 50px;
+  text-align: center;
+}
+
+.academics-subtitle {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: var(--school-dark-green);
+  font-size: 15px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.academics-title {
+  margin-bottom: 20px;
+  color: var(--school-heading);
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.academics-introduction {
+  color: var(--school-text);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* ACADEMIC LEVELS GRID */
+.academics-levels-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+/* ACADEMIC LEVEL CARD */
+.academic-level-card {
+  padding: 30px 25px;
+  background-color: var(--school-white);
+  border-radius: 12px;
+  border-bottom: 4px solid var(--school-green);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.academic-level-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* CARD NUMBER */
+.academic-level-number {
+  margin-bottom: 20px;
+  color: var(--school-primary);
+  font-size: 30px;
+  font-weight: 800;
+}
+
+/* CARD TITLE */
+.academic-level-title {
+  margin-bottom: 15px;
+  color: var(--school-dark-blue);
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* CARD DESCRIPTION */
+.academic-level-description {
+  margin-bottom: 20px;
+  color: var(--school-text);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* CLASS INFORMATION */
+.academic-level-classes {
+  display: inline-block;
+  padding: 8px 12px;
+  background-color: var(--school-light-green);
+  color: var(--school-dark-green);
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* TABLET RESPONSIVENESS */
+@media (max-width: 992px) {
+  .academics-levels-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 576px) {
+  .academics-page {
+    padding: 55px 0;
+  }
+
+  .academics-levels-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .academics-heading {
+    margin-bottom: 35px;
+  }
+
+  .academic-level-card {
+    padding: 25px 20px;
+  }
+}

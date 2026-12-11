@@ -1,0 +1,206 @@
+/* MAIN FOOTER */
+.school-footer {
+  width: 100%;
+  background-color: var(--school-dark-blue);
+  color: var(--school-white);
+  margin-top: 0;
+}
+
+
+/* FOOTER CONTAINER */
+.footer-container {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 60px 30px 50px;
+
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.4fr 0.9fr;
+  gap: 40px;
+}
+
+
+/* SCHOOL BRANDING */
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.footer-logo {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.footer-school-name {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--school-white);
+}
+
+.footer-school-description {
+  font-size: 14px;
+  line-height: 1.9;
+  color: #E0F2FE;
+  max-width: 320px;
+}
+
+
+/* FOOTER HEADINGS */
+.footer-heading {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 22px;
+  color: var(--school-light-green);
+}
+
+
+/* QUICK LINKS */
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 13px;
+}
+
+.footer-links a {
+  color: var(--school-white);
+  font-size: 14px;
+  transition: color 0.3s ease, padding-left 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: var(--school-light-green);
+  padding-left: 5px;
+}
+
+
+/* CONTACT INFORMATION */
+.footer-contact p {
+  font-size: 14px;
+  margin-bottom: 15px;
+  line-height: 1.8;
+  color: #E0F2FE;
+  overflow-wrap: anywhere;
+}
+
+.footer-contact-label {
+  display: block;
+  font-weight: 700;
+  color: var(--school-white);
+  margin-bottom: 3px;
+}
+
+.footer-contact a {
+  color: #E0F2FE;
+  transition: color 0.3s ease;
+}
+
+.footer-contact a:hover {
+  color: var(--school-light-green);
+}
+
+.footer-contact-note {
+  margin-top: 20px;
+}
+
+
+/* SOCIAL MEDIA */
+.footer-social p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #E0F2FE;
+  margin-bottom: 18px;
+}
+
+.footer-social-links {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.footer-social-links span {
+  width: fit-content;
+  color: var(--school-white);
+  font-size: 14px;
+}
+
+
+/* COPYRIGHT SECTION */
+.footer-bottom {
+  width: 100%;
+  text-align: center;
+  padding: 20px 15px;
+  background-color: var(--school-dark-green);
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.footer-bottom p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--school-white);
+}
+
+
+/* TABLET RESPONSIVENESS */
+@media (max-width: 1000px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 45px;
+    padding: 50px 35px;
+  }
+}
+
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 45px 22px 35px;
+  }
+
+  .footer-brand {
+    align-items: flex-start;
+  }
+
+  .footer-logo {
+    width: 48px;
+    height: 48px;
+  }
+
+  .footer-school-name {
+    font-size: 18px;
+  }
+
+  .footer-heading {
+    font-size: 17px;
+    margin-bottom: 16px;
+  }
+
+  .footer-school-description {
+    font-size: 13px;
+  }
+
+  .footer-contact p,
+  .footer-links a,
+  .footer-social p,
+  .footer-social-links span {
+    font-size: 13px;
+  }
+
+  .footer-bottom {
+    padding: 18px 15px;
+  }
+
+  .footer-bottom p {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,274 @@
+/* SCHOOL HEADER */
+
+.school-header {
+  width: 100%;
+  min-height: 95px;
+  padding: 15px 5%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+
+  background-color: var(--school-white);
+
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+
+/* SCHOOL BRANDING */
+
+.school-brand {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.school-brand-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.school-logo {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+}
+
+.school-brand-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.school-name {
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--school-dark-blue);
+}
+
+.school-motto {
+  font-size: 13px;
+  color: var(--school-dark-green);
+  margin-top: 4px;
+}
+
+
+/* NAVIGATION MENU */
+
+.school-navigation {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.navigation-list {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navigation-item {
+  display: inline-block;
+}
+
+.navigation-link {
+  display: inline-block;
+
+  color: var(--school-text);
+  font-size: 14px;
+  font-weight: 600;
+
+  padding: 10px 0;
+
+  transition: color 0.3s ease;
+}
+
+.navigation-link:hover {
+  color: var(--school-dark-green);
+}
+
+/* ACTIVE PAGE LINK */
+
+.navigation-link.active-link {
+  color: var(--school-dark-blue);
+  border-bottom: 3px solid var(--school-green);
+}
+
+
+/* ADMISSION BUTTON */
+
+.navigation-action {
+  display: flex;
+  align-items: center;
+}
+
+.admission-button {
+  display: inline-block;
+
+  padding: 11px 22px;
+
+  background-color: var(--school-dark-green);
+  color: var(--school-white);
+
+  font-size: 14px;
+  font-weight: 600;
+
+  border-radius: 6px;
+
+  transition: background-color 0.3s ease,
+              transform 0.3s ease;
+}
+
+.admission-button:hover {
+  background-color: var(--school-dark-blue);
+  transform: translateY(-2px);
+}
+
+
+/* MOBILE MENU BUTTON */
+
+.mobile-menu-button {
+  display: none;
+
+  width: 42px;
+  height: 42px;
+
+  border: none;
+  border-radius: 5px;
+
+  background-color: var(--school-light-blue);
+
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 5px;
+
+  cursor: pointer;
+}
+
+.mobile-menu-button span {
+  display: block;
+
+  width: 22px;
+  height: 3px;
+
+  background-color: var(--school-dark-blue);
+  border-radius: 3px;
+
+  transition: 0.3s ease;
+}
+
+
+/* TABLET AND MOBILE RESPONSIVENESS */
+
+@media (max-width: 1050px) {
+
+  .school-header {
+    min-height: 85px;
+    flex-wrap: wrap;
+    padding: 12px 4%;
+  }
+
+  .school-name {
+    font-size: 18px;
+  }
+
+  .mobile-menu-button {
+    display: flex;
+    margin-left: auto;
+  }
+
+  .school-navigation {
+    display: none;
+
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+
+    gap: 20px;
+    padding: 20px 0 10px;
+
+    border-top: 1px solid #E2E8F0;
+  }
+
+  .school-navigation.navigation-open {
+    display: flex;
+  }
+
+  .navigation-list {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 5px;
+  }
+
+  .navigation-item {
+    width: 100%;
+  }
+
+  .navigation-link {
+    display: block;
+    width: 100%;
+    padding: 12px 10px;
+  }
+
+  .navigation-link.active-link {
+    background-color: var(--school-light-blue);
+    border-bottom: none;
+    border-left: 4px solid var(--school-green);
+  }
+
+  .navigation-action {
+    width: 100%;
+  }
+
+  .admission-button {
+    width: 100%;
+    text-align: center;
+  }
+
+}
+
+
+/* SMALL MOBILE SCREENS */
+
+@media (max-width: 480px) {
+
+  .school-header {
+    padding: 12px 4%;
+  }
+
+  .school-logo {
+    width: 48px;
+    height: 48px;
+  }
+
+  .school-brand-link {
+    gap: 8px;
+  }
+
+  .school-name {
+    font-size: 15px;
+    max-width: 220px;
+  }
+
+  .school-motto {
+    font-size: 11px;
+  }
+
+  .mobile-menu-button {
+    width: 38px;
+    height: 38px;
+  }
+
+}

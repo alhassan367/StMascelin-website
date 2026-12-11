@@ -1,0 +1,19 @@
+/* HOME PAGE */
+.home-page {
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+/* HOME PAGE SECTIONS */
+.home-page > section {
+  width: 100%;
+}
+
+/* RESPONSIVE HOME PAGE */
+@media (max-width: 768px) {
+  .home-page {
+    width: 100%;
+    overflow-x: hidden;
+  }
+}

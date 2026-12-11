@@ -1,0 +1,97 @@
+/* CORE VALUES SECTION */
+.core-values-section {
+  padding: 85px 5%;
+  background-color: var(--school-white);
+}
+
+.core-values-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.core-values-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.core-values-subtitle {
+  color: var(--school-secondary-dark);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.core-values-title {
+  font-size: 36px;
+  color: var(--school-primary-dark);
+  margin: 12px 0;
+}
+
+.core-values-introduction {
+  color: var(--school-text);
+  font-size: 15px;
+}
+
+
+/* CORE VALUES GRID */
+
+.core-values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+
+/* CORE VALUE CARDS */
+
+.core-value-card {
+  padding: 30px 25px;
+  background-color: var(--school-light-green);
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+
+.core-value-card:hover {
+  background-color: var(--school-light-blue);
+  transform: translateY(-6px);
+}
+
+
+.core-value-icon {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+
+.core-value-title {
+  color: var(--school-dark-green);
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+
+.core-value-description {
+  color: var(--school-text);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+  .core-values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+
+@media (max-width: 550px) {
+  .core-values-grid {
+    grid-template-columns: 1fr;
+  }
+
+}

@@ -1,0 +1,204 @@
+/* =================================
+   HERO SECTION
+================================= */
+
+.hero-section {
+  width: 100%;
+  min-height: 600px;
+
+  background-image: url("/images/school-hero.jpg");
+
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  position: relative;
+}
+
+
+/* =================================
+   HERO OVERLAY
+================================= */
+
+.hero-overlay {
+  width: 100%;
+  min-height: 600px;
+
+  display: flex;
+  align-items: center;
+
+  background: linear-gradient(
+    to right,
+    rgba(3, 105, 161, 0.88),
+    rgba(3, 105, 161, 0.45),
+    rgba(3, 105, 161, 0.10)
+  );
+}
+
+
+/* HERO CONTAINER */
+
+.hero-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+/* HERO CONTENT */
+
+.hero-content {
+  max-width: 650px;
+
+  padding: 80px 0;
+
+  color: var(--school-white);
+}
+
+
+.hero-subtitle {
+  display: inline-block;
+
+  margin-bottom: 18px;
+
+  color: var(--school-light-green);
+
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+
+.hero-title {
+  font-size: clamp(36px, 5vw, 60px);
+
+  font-weight: 800;
+
+  line-height: 1.15;
+
+  margin-bottom: 25px;
+}
+
+
+.hero-highlight {
+  display: block;
+
+  color: #86EFAC;
+}
+
+
+.hero-description {
+  max-width: 550px;
+
+  font-size: 17px;
+
+  line-height: 1.8;
+
+  margin-bottom: 35px;
+
+  color: var(--school-white);
+}
+
+
+/* =================================
+   HERO BUTTONS
+================================= */
+
+.hero-buttons {
+  display: flex;
+
+  align-items: center;
+
+  flex-wrap: wrap;
+
+  gap: 15px;
+}
+
+
+.hero-explore-button {
+  padding: 14px 25px;
+
+  background-color: var(--school-secondary);
+
+  color: var(--school-white);
+
+  border-radius: 6px;
+
+  font-weight: 600;
+
+  transition: 0.3s ease;
+}
+
+
+.hero-explore-button:hover {
+  background-color: var(--school-secondary-dark);
+
+  transform: translateY(-3px);
+}
+
+
+.hero-admission-button {
+  padding: 14px 25px;
+
+  background-color: var(--school-white);
+
+  color: var(--school-primary-dark);
+
+  border-radius: 6px;
+
+  font-weight: 600;
+
+  transition: 0.3s ease;
+}
+
+
+.hero-admission-button:hover {
+  background-color: var(--school-light-blue);
+
+  transform: translateY(-3px);
+}
+
+
+/* =================================
+   HERO RESPONSIVENESS
+================================= */
+
+@media (max-width: 768px) {
+
+  .hero-section,
+  .hero-overlay {
+    min-height: 550px;
+  }
+
+  .hero-content {
+    padding: 60px 0;
+  }
+
+  .hero-title {
+    font-size: 38px;
+  }
+
+  .hero-description {
+    font-size: 15px;
+  }
+
+}
+
+
+@media (max-width: 480px) {
+
+  .hero-section,
+  .hero-overlay {
+    min-height: 500px;
+  }
+
+  .hero-title {
+    font-size: 32px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+}
